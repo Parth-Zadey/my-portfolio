@@ -863,25 +863,18 @@ function ProjectCard({ project }) {
         ================================================= */}
 
         <div className="project-links">
-          {project.live ? (
+          {project.live && (
             <a href={project.live} target="_blank" rel="noreferrer">
               VIEW PROJECT
               <span>↗</span>
             </a>
-          ) : (
-            <span className="project-link-disabled">COMING SOON</span>
           )}
 
-          {project.github ? (
+          {project.github && (
             <a href={project.github} target="_blank" rel="noreferrer">
               GITHUB
               <span>↗</span>
             </a>
-          ) : (
-            <span className="project-link-disabled">
-              GITHUB
-              <span>—</span>
-            </span>
           )}
         </div>
       </div>
