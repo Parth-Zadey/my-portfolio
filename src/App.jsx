@@ -87,7 +87,7 @@ const projects = [
     type: "coffee",
     live: "https://parth-zadey.github.io/coffee-ordering-system/",
     github: "https://github.com/Parth-Zadey/coffee-ordering-system",
-    image: "/projects/coffee.png",
+    image: `${import.meta.env.BASE_URL}projects/coffee.png`,
   },
 
   {
@@ -100,7 +100,7 @@ const projects = [
     type: "portfolio",
     live: "",
     github: "",
-    image: "/projects/portfolio.png",
+    image: `${import.meta.env.BASE_URL}projects/portfolio.png`,
   },
 
   {
@@ -113,7 +113,7 @@ const projects = [
     type: "safety",
     live: "https://parth-zadey.github.io/women-safety-web-app/",
     github: "https://github.com/Parth-Zadey/women-safety-web-app",
-    image: "/projects/women-safety.png",
+    image: `${import.meta.env.BASE_URL}projects/women-safety.png`,
   },
 ];
 
