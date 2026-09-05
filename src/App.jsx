@@ -99,7 +99,7 @@ const projects = [
     tech: ["React", "JavaScript", "CSS"],
     type: "portfolio",
     live: "",
-    github: "",
+    github: "https://github.com/Parth-Zadey/my-portfolio",
     image: `${import.meta.env.BASE_URL}projects/portfolio.png`,
   },
 
