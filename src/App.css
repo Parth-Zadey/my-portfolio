@@ -5271,15 +5271,22 @@ a {
 
 @media (max-width: 600px) {
   .project-image-wrapper {
-    width: 90% !important;
-
+    width: 92% !important;
+    max-width: none !important;
     top: 50% !important;
     left: 50% !important;
+    padding: 5px !important;
 
     transform: translate(-50%, -50%) !important;
   }
 
   .project-card:hover .project-image-wrapper {
     transform: translate(-50%, -50%) scale(1.01) !important;
+  }
+
+  .project-image {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
   }
 }
