@@ -5290,3 +5290,15 @@ a {
     object-fit: contain !important;
   }
 }
+
+
+/* MOBILE TEXT READABILITY */
+@media (max-width: 600px) {
+  .project-description,
+  .journey-description,
+  .contact-description,
+  .technical-description {
+    font-size: 16px !important;
+    line-height: 1.7 !important;
+  }
+}
