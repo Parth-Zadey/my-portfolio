@@ -3890,7 +3890,7 @@ a {
 .contact-socials {
   display: flex;
 
-  gap: 25px;
+  gap: 35px;
 }
 
 .contact-socials a {
@@ -3912,9 +3912,9 @@ a {
 }
 
 .contact-socials a b {
-  font-size: 14px;
+  font-size: 17px;
 
-  font-weight: 400;
+  font-weight: 500;
 
   transition: transform 0.3s ease;
 }
