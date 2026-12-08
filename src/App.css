@@ -1951,7 +1951,7 @@ a {
   }
 
   .system {
-    transform: scale(0.61);
+    scale(0.61);
     transform-origin: center center;
   }
 
@@ -1979,7 +1979,7 @@ a {
   }
 
   .system {
-    transform: scale(0.52);
+    scale(0.52);
   }
 
   .hero-visual {
